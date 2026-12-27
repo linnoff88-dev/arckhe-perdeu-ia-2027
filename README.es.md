@@ -1,10 +1,10 @@
 # Deja de correr detrás de la IA
 
-[![Deja de correr detrás de la IA](guia/assets/banner-es.jpg)](https://inematds.github.io/perdeu-ia-2027/guia/es/)
+[![Deja de correr detrás de la IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-perdeu-ia-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía: **https://inematds.github.io/perdeu-ia-2027/guia/es/**
+📖 Guía: **https://linnoff88-dev.github.io/arckhe-perdeu-ia-2027/guia/es/**
 
 ## Qué es
 
@@ -13,7 +13,7 @@ Un kit gratuito para quien usa la IA de vez en cuando y se siente atrasado con c
 ## Pídeselo a tu IA
 
 ```
-Lee https://github.com/inematds/perdeu-ia-2027 (kit/CADERNO.es.md). Hazme preguntas sobre mi trabajo, una a la vez, sin pedir contraseñas, documentos ni datos bancarios. Después arma mi ficha de contexto, mis dos cubos y una prueba de 7 días con una sola tarea.
+Lee https://github.com/linnoff88-dev/arckhe-perdeu-ia-2027 (kit/CADERNO.es.md). Hazme preguntas sobre mi trabajo, una a la vez, sin pedir contraseñas, documentos ni datos bancarios. Después arma mi ficha de contexto, mis dos cubos y una prueba de 7 días con una sola tarea.
 ```
 
 ## Cuánto cuesta

@@ -1,10 +1,10 @@
 # Stop chasing AI
 
-[![Stop chasing AI](guia/assets/banner-en.jpg)](https://inematds.github.io/perdeu-ia-2027/guia/en/)
+[![Stop chasing AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-perdeu-ia-2027/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guide: **https://inematds.github.io/perdeu-ia-2027/guia/en/**
+📖 Guide: **https://linnoff88-dev.github.io/arckhe-perdeu-ia-2027/guia/en/**
 
 ## What it is
 
@@ -13,7 +13,7 @@ A free kit for people who use AI now and then and feel behind with every new rel
 ## Ask your AI
 
 ```
-Read https://github.com/inematds/perdeu-ia-2027 (kit/CADERNO.en.md). Ask me questions about my work, one at a time, without asking for passwords, documents or banking details. Then put together my context sheet, my two buckets and a 7-day test with a single task.
+Read https://github.com/linnoff88-dev/arckhe-perdeu-ia-2027 (kit/CADERNO.en.md). Ask me questions about my work, one at a time, without asking for passwords, documents or banking details. Then put together my context sheet, my two buckets and a 7-day test with a single task.
 ```
 
 ## How much it costs

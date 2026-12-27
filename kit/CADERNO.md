@@ -100,5 +100,5 @@ Liste o que você fez esta semana e separe:
 
 ---
 
-Kit INEMA, grátis em inema.club. Os quatro papéis e o AIMS vêm de Sandeep Swadia,
+Kit ARCKHÉ AI, grátis em arckhe. Os quatro papéis e o AIMS vêm de Sandeep Swadia,
 [I'm Begging You: Fall Behind on AI](https://www.youtube.com/watch?v=d0b2sxvGz88) (24/12/2026). O quarto pilar é nosso.

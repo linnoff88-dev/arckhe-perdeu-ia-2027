@@ -100,5 +100,5 @@ List what you did this week and sort it:
 
 ---
 
-INEMA kit, free at inema.club. The four roles and AIMS come from Sandeep Swadia,
+ARCKHÉ AI kit, free at arckhe. The four roles and AIMS come from Sandeep Swadia,
 [I'm Begging You: Fall Behind on AI](https://www.youtube.com/watch?v=d0b2sxvGz88) (12/24/2026). The fourth pillar is ours.

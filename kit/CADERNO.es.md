@@ -100,5 +100,5 @@ Haz una lista de lo que hiciste esta semana y sepáralo:
 
 ---
 
-Kit INEMA, gratis en inema.club. Los cuatro roles y el AIMS vienen de Sandeep Swadia,
+Kit ARCKHÉ AI, gratis en arckhe. Los cuatro roles y el AIMS vienen de Sandeep Swadia,
 [I'm Begging You: Fall Behind on AI](https://www.youtube.com/watch?v=d0b2sxvGz88) (24/12/2026). El cuarto pilar es nuestro.
